@@ -2,9 +2,6 @@
 
 Hệ thống AI đa phương thức kết hợp **LLM**, **RAG** và **Vision-Language Models** để phân tích bằng chứng vi phạm giao thông từ ảnh/PDF, tra cứu mức phạt theo Nghị định 168/2024/NĐ-CP.
 
-🔗 **Flowise UI:** http://localhost:3000  
-🔗 **Frontend Gradio:** http://localhost:7860  
-🔗 **API Documentation:** http://localhost:8080/docs
 
 ---
 
@@ -218,13 +215,3 @@ Toàn bộ hệ thống sử dụng mô hình mã nguồn mở, chạy hoàn to�
 
 ---
 
-## ⚠️ Lưu ý
-
-1. **Hiệu suất:** VLM chạy trên CPU rất chậm (2-5 phút/ảnh). Khuyến nghị sử dụng GPU.
-2. **Độ chính xác:** Kết quả phân tích VLM mang tính tham khảo, không thay thế phán quyết pháp lý.
-3. **Mức phạt:** Dựa trên Nghị định 168/2024, có thể thay đổi theo thời gian. Hãy kiểm tra nguồn chính thức.
-4. **Phạt nguội:** Hệ thống KHÔNG tra cứu được lịch sử phạt nguội (không có API công khai).
-
----
-
-*Developed with 🚦 Ollama + Flowise + PaddleOCR + FastAPI*
